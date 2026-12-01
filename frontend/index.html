@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SentimentAI | Review Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Sentiment<span>AI</span></h1>
+            <p>Understand the emotion behind every review.</p>
+        </header>
+
+        <main class="analyzer-card">
+
+            <div class="card-heading">
+                <h2>Sentiment Analyzer</h2>
+                <p>Enter your movie review below to analyze its sentiment.</p>
+            </div>
+
+            <div class="input-section">
+
+                <label for="reviewInput">Your Review</label>
+
+                <textarea
+                    id="reviewInput"
+                    placeholder="Write or paste your movie review here..."
+                    rows="7"
+                ></textarea>
+
+                <div class="input-footer">
+                    <span>Powered by Machine Learning</span>
+                    <span id="charCount">0 characters</span>
+                </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+
+                <button id="analyzeBtn">
+                    Analyze Sentiment
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    Clear Review
+                </button>
+
+            </div>
+
+            <!-- Analysis Result -->
+            <div id="result" class="result hidden">
+
+                <h3>Analysis Result</h3>
+
+                <div id="sentimentLabel"></div>
+
+                <p id="resultDescription"></p>
+
+                <p id="confidenceScore"></p>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Built with NLP, Machine Learning & FastAPI</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

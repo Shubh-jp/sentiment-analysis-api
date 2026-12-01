@@ -1,0 +1,253 @@
+/* ==============================
+   GLOBAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* ==============================
+   HEADER
+================================= */
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+header h1 {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+header h1 span {
+    color: #8b5cf6;
+}
+
+header p {
+    color: #9ca3af;
+    margin-top: 12px;
+    font-size: 16px;
+}
+
+/* ==============================
+   ANALYZER CARD
+================================= */
+
+.analyzer-card {
+    background: #151c30;
+    border: 1px solid #29334d;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+.card-heading {
+    margin-bottom: 28px;
+}
+
+.card-heading h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.card-heading p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* ==============================
+   INPUT SECTION
+================================= */
+
+.input-section label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+textarea {
+    width: 100%;
+    padding: 18px;
+    background: #0b1020;
+    border: 1px solid #35415e;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    font-family: inherit;
+    resize: vertical;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+textarea::placeholder {
+    color: #64748b;
+}
+
+.input-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+/* ==============================
+   BUTTONS
+================================= */
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+button {
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Analyze Button */
+
+#analyzeBtn {
+    flex: 1;
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+}
+
+#analyzeBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+}
+
+/* Clear Button */
+
+.clear-btn {
+    width: 160px;
+    background: transparent;
+    border: 1px solid #64748b;
+    color: #cbd5e1;
+}
+
+.clear-btn:hover {
+    background: #29334d;
+    border-color: #8b5cf6;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Disabled Button */
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ==============================
+   RESULT CARD
+================================= */
+
+.result {
+    margin-top: 30px;
+    padding: 22px;
+    background: #0b1020;
+    border: 1px solid #35415e;
+    border-radius: 12px;
+}
+
+.result h3 {
+    margin-bottom: 15px;
+}
+
+#sentimentLabel {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#resultDescription,
+#confidenceScore {
+    color: #9ca3af;
+    margin-top: 8px;
+}
+
+.positive {
+    color: #22c55e;
+}
+
+.negative {
+    color: #ef4444;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 35px 0;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    .analyzer-card {
+        padding: 22px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    #analyzeBtn,
+    .clear-btn {
+        width: 100%;
+    }
+
+}
